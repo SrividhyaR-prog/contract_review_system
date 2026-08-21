@@ -1,0 +1,83 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into as of January 1, 2026
+("Effective Date") by and between Acme Analytics, Inc., a Delaware corporation with
+its principal place of business at 100 Market Street, Wilmington, DE ("Provider"),
+and Globex Corporation, a New York corporation with its principal place of business
+at 200 Park Avenue, New York, NY ("Client"). Provider and Client are each a "Party"
+and collectively the "Parties."
+
+1. SERVICES AND PAYMENT.
+Provider shall deliver contract analytics services as described in one or more
+Statements of Work ("SOW") executed by the Parties from time to time. Client shall
+pay Provider USD 25,000 per quarter, net 30 days from invoice date. Late payments
+shall accrue interest at the lesser of 1.5% per month or the maximum rate permitted
+by applicable law. Fees are exclusive of taxes, which Client shall pay except for
+taxes on Provider's net income.
+
+2. TERM AND TERMINATION.
+This Agreement begins on the Effective Date and continues for an initial term of
+one (1) year ("Initial Term"), and shall automatically renew for successive one
+(1) year periods unless either Party provides written notice of non-renewal at
+least sixty (60) days prior to the end of the then-current term. Either Party may
+terminate this Agreement for material breach if such breach remains uncured for
+thirty (30) days after written notice. Either Party may terminate immediately upon
+written notice if the other Party becomes insolvent, files for bankruptcy, or
+ceases to do business.
+
+3. CONFIDENTIALITY.
+Each Party (the "Receiving Party") shall keep confidential all non-public business,
+technical, and financial information disclosed by the other Party (the "Disclosing
+Party") and use such information solely for performance of this Agreement. The
+Receiving Party shall protect Confidential Information using at least the same
+degree of care it uses to protect its own confidential information of a similar
+nature, and in no event less than a reasonable degree of care. Obligations under
+this Section shall survive termination of this Agreement for a period of five (5)
+years.
+
+4. LIMITATION OF LIABILITY.
+EXCEPT FOR (a) WILLFUL MISCONDUCT, (b) BREACH OF SECTION 3 (CONFIDENTIALITY), OR
+(c) A PARTY'S INDEMNIFICATION OBLIGATIONS, NEITHER PARTY SHALL BE LIABLE FOR ANY
+INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOST
+PROFITS OR LOST DATA, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+PROVIDER'S AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE FEES PAID
+BY CLIENT TO PROVIDER IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO
+THE CLAIM.
+
+5. INDEMNIFICATION.
+Each Party shall defend, indemnify, and hold harmless the other Party from and
+against any third-party claims, damages, and expenses (including reasonable
+attorneys' fees) arising out of (a) the indemnifying Party's gross negligence or
+willful misconduct, or (b) the indemnifying Party's breach of its confidentiality
+obligations under this Agreement.
+
+6. INTELLECTUAL PROPERTY.
+Each Party retains all right, title, and interest in and to its Background IP.
+Provider hereby grants Client a non-exclusive, worldwide, royalty-free license to
+use the Deliverables solely for Client's internal business purposes. Client shall
+not reverse engineer, decompile, or attempt to derive the source code of any
+Provider software made available under this Agreement.
+
+7. GOVERNING LAW AND DISPUTE RESOLUTION.
+This Agreement shall be governed by and construed in accordance with the laws of
+the State of New York, without regard to its conflict of laws principles. Any
+dispute arising out of or relating to this Agreement shall be finally resolved by
+binding arbitration administered by the American Arbitration Association under its
+Commercial Arbitration Rules, with the seat of arbitration in New York, New York.
+Judgment on the award may be entered in any court of competent jurisdiction.
+
+8. MISCELLANEOUS.
+This Agreement, together with all SOWs, constitutes the entire agreement between
+the Parties and supersedes all prior or contemporaneous understandings. No
+amendment shall be effective unless in writing and signed by both Parties. If any
+provision is held unenforceable, the remaining provisions shall continue in full
+force and effect. Notices shall be in writing and deemed given upon receipt at the
+addresses first written above.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective
+Date.
+
+ACME ANALYTICS, INC.                    GLOBEX CORPORATION
+By: ______________________              By: ______________________
+Name:                                   Name:
+Title:                                  Title:

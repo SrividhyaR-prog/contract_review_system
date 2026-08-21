@@ -1,0 +1,22 @@
+# Contract Review System — dependencies
+# Tested against Python 3.11.
+
+# LangChain core + structured output
+langchain>=0.2.0
+langchain-core>=0.2.0
+pydantic>=2.0.0
+
+# LLM providers — pick the one you have a key for. Both are optional;
+# the system runs in deterministic fallback mode if neither is configured.
+langchain-google-genai>=1.0.0
+langchain-openai>=0.1.0
+
+# Deep Agents — orchestrator with planning + virtual filesystem
+deepagents>=0.1.0
+
+# Document loaders for the ingestion tool (.txt/.pdf/.docx)
+pypdf>=4.0.0
+python-docx>=1.1.0
+
+# Utilities
+python-dotenv>=1.0.0

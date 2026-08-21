@@ -1,0 +1,34 @@
+{
+  "document_name": "master_services_agreement.txt",
+  "extraction_mode": "fallback",
+  "clauses": {
+    "payment_terms": "by applicable law. Fees are exclusive of taxes, which Client shall pay except for",
+    "governing_law": "This Agreement shall be governed by and construed in accordance with the laws of\nthe State of New York, without regard to its conflict of laws principles. Any\ndispute arising out of or relating to this Agreement shall be finally resolved by\nbinding arbitration administered by the American Arbitration Association under its\nCommercial Arbitration Rules, with the seat of arbitration in New York, New York.",
+    "dispute_resolution": "Any\ndispute arising out of or relating to this Agreement shall be finally resolved by\nbinding arbitration administered by the American Arbitration Association under its\nCommercial Arbitration Rules, with the seat of arbitration in New York, New York.\nJudgment on the award may be entered in any court of competent jurisdiction."
+  },
+  "confidence": 0.6,
+  "review": {
+    "coverage": 0.4,
+    "grounded": true,
+    "findings": [
+      {
+        "clause_type": "term_termination",
+        "issue": "Missing \u2014 no specialist returned this clause.",
+        "severity": "warning"
+      },
+      {
+        "clause_type": "confidentiality",
+        "issue": "Missing \u2014 no specialist returned this clause.",
+        "severity": "warning"
+      },
+      {
+        "clause_type": "limitation_liability",
+        "issue": "Missing \u2014 no specialist returned this clause.",
+        "severity": "warning"
+      }
+    ],
+    "notes": [
+      "Coverage low \u2014 escalate to a human reviewer."
+    ]
+  }
+}
